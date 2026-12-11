@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PAYDEN — Market Intelligence</title>
+</head>
+<body>
+  <header>
+    <h1>PAY<span>DEN</span></h1>
+    <div class="status">
+      <span id="fps">FPS --</span>
+      <span id="lat">Latency --</span>
+      <span id="conn" class="dot"></span>
+      <button id="mode">Layout: grid</button>
+    </div>
+  </header>
+  <main>
+    <section class="panel arena"><h2>Live Market Arena</h2><canvas id="arena"></canvas></section>
+    <section class="panel heat"><h2>Heatmap</h2><svg id="heatmap"></svg></section>
+    <section class="panel chart">
+      <h2>Pro Chart <select id="sym"></select> <select id="tf"><option>1m</option><option>5m</option><option selected>15m</option><option>1h</option><option>4h</option><option>1d</option></select></h2>
+      <div id="chart"></div>
+    </section>
+    <aside class="panel ai">
+      <h2>Claude Analyst</h2>
+      <div id="log"></div>
+      <div class="row"><input id="q" placeholder="Ask about the market…" /><button id="send">Send</button></div>
+    </aside>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
